@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myrlin-studio": {
+      "type": "http",
+      "url": "https://api.myrlin.io/mcp"
+    }
+  }
+}
