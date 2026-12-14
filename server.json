@@ -4,14 +4,14 @@
   "title": "Myrlin Studio MCP (Myrlin Core 2.8)",
   "description": "Build, edit, animate, and export 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core.",
   "version": "1.1.0",
-  "websiteUrl": "https://forge.myrlin.io/docs/mcp",
+  "websiteUrl": "https://myrlin.io/docs/mcp",
   "repository": {
     "url": "https://github.com/MyrlinLabs/myrlin-studio-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://forge.myrlin.io/home-studio/hat-mark.svg",
+      "src": "https://myrlin.io/home-studio/hat-mark.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"

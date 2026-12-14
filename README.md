@@ -2,20 +2,20 @@
 
 [![Glama MCP Score](https://glama.ai/mcp/connectors/io.myrlin/studio/badges/score.svg)](https://glama.ai/mcp/connectors/io.myrlin/studio)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.myrlin%2Fstudio%20v1.1.0-0ea5e9)](https://registry.modelcontextprotocol.io/v0/servers?search=myrlin)
-[![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-22c55e)](https://forge.myrlin.io/docs/mcp)
+[![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-22c55e)](https://myrlin.io/docs/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-Official hosted remote **Model Context Protocol (MCP)** server for **[Myrlin Studio](https://forge.myrlin.io)**, powered by **Myrlin Core 2.8**. Build, edit, animate, add particle effects, and export production 3D models for **Minecraft** (`.bbmodel`, Java, Bedrock `.mcaddon`, ModelEngine, MythicMobs, ItemsAdder, Oraxen), **Hytale** (`.blockymodel`, `.blockyanim`, drop-in packs), **game engines** (`GLB`, `FBX`, `OBJ`, `USDZ`), and **3D printing** (`STL`, `3MF`) directly from Claude, Cursor, Windsurf, VS Code, ChatGPT, and Codex.
+Official hosted remote **Model Context Protocol (MCP)** server for **[Myrlin Studio](https://myrlin.io)**, powered by **Myrlin Core 2.8**. Build, edit, animate, add particle effects, and export production 3D models for **Minecraft** (`.bbmodel`, Java, Bedrock `.mcaddon`, ModelEngine, MythicMobs, ItemsAdder, Oraxen), **Hytale** (`.blockymodel`, `.blockyanim`, drop-in packs), **game engines** (`GLB`, `FBX`, `OBJ`, `USDZ`), and **3D printing** (`STL`, `3MF`) directly from Claude, Cursor, Windsurf, VS Code, ChatGPT, and Codex.
 
 > **Repository Scope:** This public repository holds the official client configuration (`.mcp.json`, `.cursor-plugin/plugin.json`), Official MCP Registry manifest (`server.json`), and integration documentation for the hosted remote endpoint `https://api.myrlin.io/mcp`. No local install or server hosting is required.
 
 ## Live Endpoint & Verification
 
 - **Remote Endpoint (Streamable HTTP):** `https://api.myrlin.io/mcp`
-- **Official Documentation:** [forge.myrlin.io/docs/mcp](https://forge.myrlin.io/docs/mcp)
+- **Official Documentation:** [myrlin.io/docs/mcp](https://myrlin.io/docs/mcp)
 - **Official MCP Registry:** `io.myrlin/studio` (`v1.1.0`, [registry JSON](https://registry.modelcontextprotocol.io/v0/servers?search=myrlin))
 - **Glama Verified Connector:** [glama.ai/mcp/connectors/io.myrlin/studio](https://glama.ai/mcp/connectors/io.myrlin/studio) (inspect all 10 tools and test online with MCP Inspector)
-- **Authentication:** Public unauthenticated `initialize` and `tools/list`; tool execution supports **OAuth 2.1 Dynamic Client Registration (PKCE)** (`https://api.myrlin.io/.well-known/oauth-authorization-server`) or a **Bearer API Key** (`https://forge.myrlin.io/settings?section=api-keys`).
+- **Authentication:** Public unauthenticated `initialize` and `tools/list`; tool execution supports **OAuth 2.1 Dynamic Client Registration (PKCE)** (`https://api.myrlin.io/.well-known/oauth-authorization-server`) or a **Bearer API Key** (`https://myrlin.io/settings?section=api-keys`).
 - **Spend Safety:** Quote-first workflow (`quote` -> `confirm_spend`) always confirms exact credit cost with the user before starting a paid build.
 
 ---
@@ -91,7 +91,7 @@ codex mcp add myrlin-studio --url https://api.myrlin.io/mcp
 
 ### Optional: Bearer API Key Auth
 
-For headless agents or CI pipelines where interactive OAuth is not available, create a personal API key at [forge.myrlin.io/settings?section=api-keys](https://forge.myrlin.io/settings?section=api-keys) and pass it via HTTP header:
+For headless agents or CI pipelines where interactive OAuth is not available, create a personal API key at [myrlin.io/settings?section=api-keys](https://myrlin.io/settings?section=api-keys) and pass it via HTTP header:
 
 ```json
 {
@@ -120,7 +120,7 @@ For headless agents or CI pipelines where interactive OAuth is not available, cr
 | `get_model` | Read-only | Inspect model versions, animation clips, particle effects, and signed file links. |
 | `export_formats` | Read-only | List available 3D printing and game-engine export formats for a saved model version. |
 | `export_model` | Action | Export a saved model version to `stl`, `3mf`, `obj`, `usdz`, `fbx`, or `glb`. |
-| `install` | Read-only | Package 1 to 20 models into a Hytale drop-in pack or Minecraft pack with a 7-day install code (`forge.myrlin.io/get/CODE`). |
+| `install` | Read-only | Package 1 to 20 models into a Hytale drop-in pack or Minecraft pack with a 7-day install code (`myrlin.io/get/CODE`). |
 | `check_credits` | Read-only | Check credit balance, action prices, daily caps, and remaining builds today. |
 | `get_guide` | Read-only | Built-in technical guides for Minecraft namespaces/packs, Hytale packs, Blockbench opening, and prompting. |
 
@@ -135,11 +135,12 @@ For headless agents or CI pipelines where interactive OAuth is not available, cr
 
 ## Links & Companion Starter Packs
 
-- **Myrlin Studio App:** [forge.myrlin.io](https://forge.myrlin.io)
-- **MCP Integration Docs:** [forge.myrlin.io/docs/mcp](https://forge.myrlin.io/docs/mcp)
-- **REST API Docs:** [forge.myrlin.io/docs/api](https://forge.myrlin.io/docs/api)
-- **3D Model Generator:** [forge.myrlin.io/3d-model-generator](https://forge.myrlin.io/3d-model-generator)
-- **3D Printing Exports (`STL` / `3MF`):** [forge.myrlin.io/3d-printing](https://forge.myrlin.io/3d-printing)
+- **Myrlin Studio App:** [myrlin.io](https://myrlin.io)
+- **MCP Integration Docs:** [myrlin.io/docs/mcp](https://myrlin.io/docs/mcp)
+- **REST API Docs:** [myrlin.io/docs/api](https://myrlin.io/docs/api)
+- **Plans & Pricing:** [myrlin.io/pricing](https://myrlin.io/pricing)
+- **3D Model Generator:** [myrlin.io/3d-model-generator](https://myrlin.io/3d-model-generator)
+- **3D Printing Exports (`STL` / `3MF`):** [myrlin.io/3d-printing](https://myrlin.io/3d-printing)
 - **Minecraft Starter Packs (`.bbmodel`, `.mcaddon`, ModelEngine):** [MyrlinLabs/myrlin-minecraft-starter-packs](https://github.com/MyrlinLabs/myrlin-minecraft-starter-packs)
 - **Hytale Starter Packs (`.blockymodel`, `.blockyanim`):** [MyrlinLabs/myrlin-hytale-starter-packs](https://github.com/MyrlinLabs/myrlin-hytale-starter-packs)
 - **Support:** `support@myrlin.io`
