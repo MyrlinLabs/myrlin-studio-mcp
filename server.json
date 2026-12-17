@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.myrlin/studio",
-  "title": "Myrlin Studio MCP (Myrlin Core 2.8)",
-  "description": "Build, edit, animate, and export 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core.",
-  "version": "1.1.0",
+  "title": "Myrlin Studio MCP",
+  "description": "Build, edit, animate & export 3D models for Minecraft, Blockbench (.bbmodel), Hytale & 3D printing.",
+  "version": "1.1.1",
   "websiteUrl": "https://myrlin.io/docs/mcp",
   "repository": {
     "url": "https://github.com/MyrlinLabs/myrlin-studio-mcp",

@@ -1,0 +1,44 @@
+{
+  "name": "@myrlin/mcp",
+  "version": "1.1.1",
+  "description": "Thin stdio-to-Streamable-HTTP bridge for Myrlin Studio MCP (Minecraft, Blockbench .bbmodel, Hytale, and 3D printing).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "myrlin-mcp": "./bin/myrlin-mcp.mjs"
+  },
+  "main": "./bin/myrlin-mcp.mjs",
+  "files": [
+    "bin/",
+    "README.md",
+    "server.json",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/myrlin-mcp.mjs",
+    "test": "node --test test/bridge.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "myrlin",
+    "minecraft",
+    "blockbench",
+    "bbmodel",
+    "hytale",
+    "blockymodel",
+    "3d-models",
+    "3d-printing",
+    "stl",
+    "3mf",
+    "game-assets"
+  ],
+  "homepage": "https://myrlin.io/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MyrlinLabs/myrlin-studio-mcp.git"
+  }
+}
